@@ -1,0 +1,165 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio de Metodología de la Enseñanza de la Física</title>
+<style>
+  :root{--fondo:#f7f5f0;--papel:#fff;--tinta:#1d2433;--suave:#5b6475;--azul:#1f3a68;--acento:#a8572a;--linea:#e2ddd2}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fondo);color:var(--tinta);line-height:1.65}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25}
+  nav{position:sticky;top:0;background:var(--azul);z-index:5;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;padding:12px 16px}
+  nav a{color:#fff;text-decoration:none;font-size:.92rem}
+  nav a:hover,nav a:focus-visible{text-decoration:underline}
+  header{text-align:center;padding:72px 16px 56px;border-bottom:1px solid var(--linea)}
+  header h1{font-size:clamp(1.8rem,5vw,3rem);color:var(--azul);max-width:760px;margin:0 auto 18px}
+  header p{color:var(--suave)}
+  .formula{font-family:Georgia,serif;font-style:italic;color:var(--acento);font-size:1.3rem;margin-bottom:14px}
+  main{max-width:880px;margin:0 auto;padding:0 16px}
+  section{padding:52px 0 8px;scroll-margin-top:50px}
+  @media (max-width:700px){nav{position:static}section{scroll-margin-top:0}}
+  h2{font-size:1.6rem;color:var(--azul);border-bottom:3px solid var(--acento);display:inline-block;padding-bottom:4px;margin-bottom:22px}
+  .rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .tarjeta{background:var(--papel);border:1px solid var(--linea);border-radius:8px;padding:20px}
+  .tarjeta h3{font-size:1.1rem;margin-bottom:8px}
+  .tarjeta p{color:var(--suave);font-size:.95rem}
+  .tarjeta a{display:inline-block;margin-top:12px;color:var(--acento);font-weight:600}
+  .pendiente{display:inline-block;margin-top:12px;color:var(--suave);font-size:.85rem;font-style:italic}
+  footer{text-align:center;color:var(--suave);padding:48px 16px 28px;font-size:.9rem}
+  #foto,.sinfoto{width:140px;height:140px;border-radius:50%;object-fit:cover;margin:0 auto 20px;display:block;border:4px solid var(--acento)}
+  .sinfoto{display:grid;place-items:center;color:var(--suave);background:var(--papel)}
+  .sub{margin:20px 0 8px}
+  dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
+  dt{font-weight:600}
+  ul{padding-left:18px;margin-bottom:8px}
+  .boton{display:inline-block;margin:16px 0;background:var(--azul);color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none}
+  .tarjeta a.boton{color:#fff}
+  #cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;text-align:center}
+  #cifras strong{display:block;font:700 2rem Georgia,serif;color:var(--acento)}
+  .tabla{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;background:var(--papel)}
+  th,td{border:1px solid var(--linea);padding:10px 12px;text-align:left}
+  th{background:var(--azul);color:#fff}
+  #invertida{margin-bottom:16px}
+  .momento{border-top:3px solid var(--acento);padding-top:10px}
+  .momento h4{color:var(--azul);font:700 1.05rem Georgia,serif;margin-bottom:6px}
+  .momento p{margin-bottom:8px}
+  .tarjeta .momento p.meta{color:var(--tinta);background:var(--fondo);border-radius:6px;padding:8px 10px}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#presentacion">Presentación</a>
+  <a href="#metodologias">Metodologías activas</a>
+  <a href="#proyecto">Proyecto web</a>
+  <a href="#recursos">Recursos</a>
+  <a href="#tic">TIC</a>
+  <a href="#trabajos">Trabajos</a>
+  <a href="#reflexion">Reflexión</a>
+</nav>
+<header>
+  <img id="foto" src="data:image/jpeg;base64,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" alt="Foto de Alex Onofre Aguilar">
+  <h1>Portafolio de Metodología de la Enseñanza de la Física</h1>
+  <p><strong id="nombre"></strong></p>
+  <p id="datos"></p>
+</header>
+<main>
+  <section id="presentacion"><h2>Presentación del docente</h2><div class="tarjeta"><p id="textoPresentacion"></p><h3 class="sub">Sobre este portafolio</h3><dl id="ficha"></dl></div></section>
+  <section id="metodologias"><h2>Metodologías activas</h2><article class="tarjeta" id="invertida"><h3>Aula invertida (Flipped classroom): ley de Coulomb</h3><div class="rejilla momentos"></div></article><div class="rejilla"></div></section>
+  <section id="proyecto"><h2>Proyecto web</h2><div class="tarjeta"><p id="textoProyecto"></p><a id="botonProyecto" class="boton" target="_blank" rel="noopener">Visitar la página web</a><div id="cifras"></div></div></section>
+  <section id="recursos"><h2>Recursos educativos</h2><div class="tabla"></div></section>
+  <section id="tic"><h2>TIC utilizadas</h2><div class="rejilla"></div></section>
+  <section id="trabajos"><h2>Trabajos realizados en el curso</h2><div class="tabla"></div></section>
+  <section id="reflexion"><h2>Reflexión</h2><div class="tarjeta"><p id="textoReflexion"></p></div></section>
+</main>
+<footer id="pie"></footer>
+
+<script>
+// ===== EDITA SOLO ESTA PARTE =====
+const info = {
+  nombre: "Alex Onofre Aguilar",
+  datos: "[Facultad] · 2026 · Docente del curso: [nombre]",
+  presentacion: "Soy Alex Onofre Aguilar. En este portafolio reúno mi trabajo en el curso de Metodología de la Enseñanza de la Física: una clase invertida sobre la ley de Coulomb, los recursos que usé y una web de orientación sobre grupos de investigación.",
+  proyecto: "Web de orientación sobre grupos de investigación.",
+  enlaceProyecto: "https://metodologia-1-balu.onrender.com/",   // pega aquí el link de tu proyecto
+  reflexion: "Al planificar la clase de la ley de Coulomb vi que enseñar física empieza por conocer a quién se enseña y dividir el tema en partes digeribles. Los ejemplos de la vida real ayudan a introducir la teoría, y una evaluación rápida muestra qué conviene reforzar. Aplicaría esta secuencia de antes, durante y después en mis próximas clases.",
+  firma: "Alex Onofre Aguilar · [Escuela profesional] · [Universidad] · 2026"
+};
+const ficha = [["Área temática","Didáctica de la Física"],["Nivel","Pregrado universitario"],["Año","2026"],["Metodologías","Flipped classroom, ABC y AOP, aplicadas en la web"],["Producto final","Web de orientación sobre grupos de investigación","https://metodologia-1-balu.onrender.com/"]];
+const metodologias = [
+  ["Aprendizaje basado en casos (ABC)", ["Caso: Rutas del bus, aplicado a la E.T. “La 50” (nivel universitario, introducción al cálculo variacional).","Situación: por las obras de la Línea 2 del Metro de Lima, los desvíos añaden entre 2,4 y 3,1 km, el viaje de ida y vuelta demora cerca de 40 % más, se pierden pasajeros y sube el gasto de combustible.","Preguntas: ¿cómo recuperar la confianza de los usuarios?, ¿qué pasará con los horarios? y ¿qué debe hacer el gerente?","Análisis: se plantea la longitud del recorrido como una integral y, con la ecuación de Euler-Lagrange, se muestra que en un plano la distancia más corta entre dos puntos es la recta. En la ciudad, conviene la ruta viable más directa, considerando también el tráfico."], "Presentación del caso."],
+  ["Aprendizaje orientado a proyectos (AOP)", ["Proyecto del equipo: resolver un problema que enfrenta todo estudiante a mitad de la carrera, a qué grupo de investigación pertenecer.","Etapa 1. Investigación de fuentes: VRIP, publicaciones 2020–2026 y resoluciones de proyectos 2026.","Etapa 2. Diseño del cuestionario y del modelo que calcula la afinidad con cada grupo.","Etapa 3. Construcción, prueba y mejora de la página con fichas de cada grupo."], "Web de orientación sobre grupos de investigación."]
+];
+// Clase invertida: [momento, [párrafos], meta, texto del enlace, enlace]
+const invertida = [
+  ["Antes", ["Primero analizo a qué tipo de personas me voy a presentar y escojo el tema de manera que sea digerible. Para ello lo desmenuzo y lo divido, de modo que esta primera clase trate únicamente sobre la ley de Coulomb."],
+    "Que el alumno se interese por el tema y tenga una buena primera impresión de la clase.", "", ""],
+  ["Durante", ["Inicio con una presentación del tema, con ejemplos básicos y casos vistos en la vida real, comparando la electrostática con el magnetismo: por ejemplo, cómo los imanes se atraen y se repelen. Aclaro que es solo una analogía, porque los polos magnéticos no son cargas eléctricas.",
+    "Luego explico la teoría fundamental de las cargas eléctricas, cómo aplicar la ley de Coulomb y algunos ejercicios resueltos."],
+    "Que el alumno aprenda cómo interactúan las cargas eléctricas y cómo aplicar la ley de Coulomb.", "Ver la presentación", "https://docs.google.com/presentation/d/1RsSa3zI53XN_eLbeHHFwNxgm-6HMmaRGfCCz8PBj_s4/preview?slide=id.g38b9dc1f526_0_68"],
+  ["Después", ["Una vez concluido el tema, asigno algunos problemas y hago una pequeña actividad para ver qué puntos se deben reforzar en la próxima clase.",
+    "Para ello uso la plataforma Kahoot! como evaluación rápida."],
+    "Que la gran mayoría sepa cómo interactúan las cargas eléctricas; la plataforma me dará una idea de cuántos lo entendieron.", "Ver el Kahoot!", "https://create.kahoot.it/share/intro-a-la-carga-electrica-y-sus-fuerzas/010d1807-c739-460d-b9ca-336bfeb5db2e"]
+];
+const cifras = [];   // opcional, ej.: [["10","encuestados"]]
+const tic = [["Google Slides","Presentación de la clase sobre cargas eléctricas y ley de Coulomb."],["Kahoot!","Evaluación rápida para identificar los puntos a reforzar."]];
+// Recursos: [recurso, metodología, para qué sirve, archivo o link]
+const recursos = [["Presentación: ley de Coulomb","Aula invertida","Explicar la teoría y los ejercicios resueltos","https://docs.google.com/presentation/d/1RsSa3zI53XN_eLbeHHFwNxgm-6HMmaRGfCCz8PBj_s4/preview?slide=id.g38b9dc1f526_0_68"],["Kahoot!: la carga eléctrica y sus fuerzas","Aula invertida","Evaluar la comprensión","https://create.kahoot.it/share/intro-a-la-carga-electrica-y-sus-fuerzas/010d1807-c739-460d-b9ca-336bfeb5db2e"],["Presentación: Rutas del bus","ABC","Plantear el caso e introducir el cálculo variacional","ABC.pdf"],["Web de grupos de investigación","AOP","Orientar sobre los grupos de investigación",info.enlaceProyecto]];
+// Trabajos: [trabajo, estado]
+const trabajos = [["[Trabajo 1]","[Entregado]"],["[Trabajo 2]","[En proceso]"]];
+// ===== FIN DE LA PARTE EDITABLE =====
+
+const el = (tag, texto, clase) => { const e = document.createElement(tag); if (texto) e.textContent = texto; if (clase) e.className = clase; return e; };
+const id = x => document.getElementById(x);
+const q = x => document.querySelector(x);
+id("nombre").textContent = info.nombre;
+id("datos").textContent = info.datos;
+id("textoPresentacion").textContent = info.presentacion;
+id("textoProyecto").textContent = info.proyecto;
+id("textoReflexion").textContent = info.reflexion;
+id("pie").textContent = info.firma;
+if (info.enlaceProyecto) id("botonProyecto").href = info.enlaceProyecto;
+for (const [k, v, link] of ficha) {
+  const dd = el("dd", link ? "" : v);
+  if (link) { const a = el("a", v); a.href = link; a.target = "_blank"; a.rel = "noopener"; dd.append(a); }
+  id("ficha").append(el("dt", k), dd);
+}
+for (const [momento, parrafos, meta, texto, link] of invertida) {
+  const d = el("div", "", "momento");
+  d.append(el("h4", momento));
+  parrafos.forEach(x => d.append(el("p", x)));
+  d.append(el("p", "Meta: " + meta, "meta"));
+  if (link) { const a = el("a", texto + " →"); a.href = link; a.target = "_blank"; a.rel = "noopener"; d.append(a); }
+  q("#invertida .momentos").append(d);
+}
+for (const [titulo, puntos, productos] of metodologias) {
+  const t = el("article", "", "tarjeta"), ul = el("ul");
+  puntos.forEach(p => ul.append(el("li", p)));
+  t.append(el("h3", titulo), ul, el("p", "Productos: " + productos));
+  q("#metodologias > .rejilla").append(t);
+}
+for (const [n, d] of cifras) { const c = el("div"); c.append(el("strong", n), el("span", d)); id("cifras").append(c); }
+for (const [h, d] of tic) { const t = el("article", "", "tarjeta"); t.append(el("h3", h), el("p", d)); q("#tic .rejilla").append(t); }
+function tabla(seccion, cabeceras, filas) {
+  const t = el("table"), cab = t.createTHead().insertRow(), cuerpo = t.createTBody();
+  cabeceras.forEach(c => cab.append(el("th", c)));
+  for (const fila of filas) {
+    const tr = cuerpo.insertRow();
+    fila.forEach((valor, i) => {
+      const td = tr.insertCell();
+      if (cabeceras[i] === "Archivo") {
+        if (valor) { const a = el("a", "Ver"); a.href = valor; a.target = "_blank"; a.rel = "noopener"; td.append(a); }
+        else td.textContent = "Pendiente";
+      } else td.textContent = valor;
+    });
+  }
+  q("#" + seccion + " .tabla").append(t);
+}
+tabla("recursos", ["Recurso","Metodología","Para qué sirve","Archivo"], recursos);
+tabla("trabajos", ["Trabajo","Estado"], trabajos);
+</script>
+</body>
+</html>
